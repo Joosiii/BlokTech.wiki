@@ -23,3 +23,8 @@ Het aanmaken van een profiel voor je huisdier in combinatie met een persoonlijk 
 - De gebruiker moet kunnen chatten met matches
 - De gebruiker moet ten alle tijden zijn voorkeuren kunnen aanpassen
 
+## Wireflow
+Link naar wireflow: https://miro.com/app/board/uXjVOIa3xLI=/
+
+## Progressive Enhancement
+Als Progressive Enhancement wil ik graag een 'drag and drop' systeem rondom het uploaden en ordenen van de foto's op de profielpagina maken. Zo zou je de foto's op de goeie volgorde kunnen uploaden, maar wellicht ben je vervolgens niet tevreden met de volgorde. Dit wil ik gaan 'enhancen' door de gebruiker de mogelijkheid te geven om de gewenste foto naar de goede plek in de orde te kunnen slepen.
