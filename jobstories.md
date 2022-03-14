@@ -13,4 +13,4 @@ Ik heb ten eerste een aantal algemene Job Stories opgesteld omtrent mijn concept
 
 De Job Story waar ik mijn feature omheen wil gaan bouwen is iets uitgebreider gemaakt, deze luidt:
 
-- Wanneer ik voor het eerst de app binnenkom, wil ik een profiel aanmaken voor mij en mijn huisdier, zodat wij zichtbaar zijn voor andere gebruikers, vervolgens wil ik mijn profiel ten alle tijde kunnen aanpassen, wanneer is dit nodig acht, zodat mijn profiel altijd up-to-date is.
+- Wanneer ik voor het eerst de app binnenkom, wil ik een profiel aanmaken voor mij en mijn huisdier, zodat wij zichtbaar zijn voor andere gebruikers, vervolgens wil ik mijn profiel ten alle tijde kunnen aanpassen, wanneer ik dit nodig acht, zodat mijn profiel altijd up-to-date is.
