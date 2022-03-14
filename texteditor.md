@@ -8,5 +8,5 @@ De editor die ik al sinds het begin van mijn CMD-carrière gebruik is Visual Stu
 - Live Share, hiermee kan je live je code delen en aan laten passen door bijvoorbeeld projectgenoten
 - OpenInBrowser, deze is niet van toepassing op dit project, maar hiermee kan je bijvoorbeeld snel een HTML bestandje bekijken in de browser
 
-Alternatieve bekende editors zijn bijvoorbeeld Atom of Sublime Text. Nadelen hiervan zijn dat Atom bijvoorbeeld in het verleden wat 'performance issues' geeft gehad. Daarnaast is Sublime Text ook een erg goede editor, maar deze is dan ook niet gratis.
+Alternatieve bekende editors zijn bijvoorbeeld Atom of Sublime Text. Nadelen hiervan zijn dat Atom bijvoorbeeld in het verleden wat 'performance issues' geeft gehad. Daarnaast is Sublime Text ook een erg goede editor, maar deze is dan ook niet gratis.\
 _bron: https://www.creativebloq.com/advice/best-code-editors_
