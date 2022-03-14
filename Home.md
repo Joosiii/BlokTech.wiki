@@ -26,6 +26,7 @@ Het aanmaken van een profiel voor je huisdier in combinatie met een persoonlijk 
 - De gebruiker moet ten alle tijden zijn voorkeuren kunnen aanpassen
 
 ## Interface
+![image](https://user-images.githubusercontent.com/82580473/158087111-1d21f5e6-0f44-4abb-b1aa-0a169e222bba.png)
 Link naar wireflow: https://miro.com/app/board/uXjVOIa3xLI=/
 
 ## Design & Styling
