@@ -31,7 +31,7 @@ Ik zal hieronder uitleggen wat ik elke week gedaan heb binnen het project.
 - Deze data vervolgens weer kunnen laten zien aan de gebruiker
 
 ### Week 5
-- Wiki afmaken en opmaken
+- Wiki 'af'maken en opmaken
 - Heroku werkend proberen te krijgen
 - Back-End afronden: finishing touches en foto's uploaden mogelijk maken
 - Front-End afronden: progressive enhancement afmaken en een web API toevoegen
