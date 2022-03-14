@@ -3,9 +3,9 @@ Ik heb een algemene Requirement List opgesteld voor mijn concept, en heb dikgedr
 
 - De gebruiker moet kunnen inloggen
 
-**- De gebruiker moet een gepersonaliseerd profiel kunnen maken**
+- **De gebruiker moet een gepersonaliseerd profiel kunnen maken**
 
-**- De gebruiker moet een huisdier profiel kunnen bijvoegen**
+- **De gebruiker moet een huisdier profiel kunnen bijvoegen**
 
 - De gebruiker moet andere profielen kunnen bekijken en genoeg informatie kunnen verkrijgen over het huisdier
 
@@ -15,4 +15,4 @@ Ik heb een algemene Requirement List opgesteld voor mijn concept, en heb dikgedr
 
 - De gebruiker moet kunnen chatten met matches
 
-**- De gebruiker moet ten alle tijden zijn voorkeuren en profiel kunnen aanpassen**
+- **De gebruiker moet ten alle tijden zijn voorkeuren en profiel kunnen aanpassen**
