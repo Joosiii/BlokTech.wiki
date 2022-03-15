@@ -1,9 +1,9 @@
-https://github.com/cmda-bt/be-course-21-22
+B. (2021, 17 mei). How to upload multiple files in Node.js. BezKoder. Geraadpleegd op 15 maart 2022, van https://www.bezkoder.com/node-js-upload-multiple-files/
 
-https://stackoverflow.com/questions/1070760/javascript-href-vs-onclick-for-callback-function-on-hyperlink
+C. (2022). GitHub - cmda-bt/be-course-21-22: 🎓 Backend · 2021–2022 · Curriculum and Syllabus. GitHub. Geraadpleegd op 14 maart 2022, van https://github.com/cmda-bt/be-course-21-22
 
-https://www.bezkoder.com/node-js-upload-multiple-files/
+Grannell, C., & Smith, J. L. (2021, 12 augustus). The best code editors in 2022: our guide to the top options. Creative Bloq. Geraadpleegd op 15 maart 2022, van https://www.creativebloq.com/advice/best-code-editors
 
-https://javascript.plainenglish.io/javascript-drag-and-drop-with-backend-interactivity-90f5ed68e576
+JavaScript - href vs onclick for callback function on Hyperlink. (2009, 1 juli). Stack Overflow. Geraadpleegd op 13 maart 2022, van https://stackoverflow.com/questions/1070760/javascript-href-vs-onclick-for-callback-function-on-hyperlink
 
-https://www.creativebloq.com/advice/best-code-editors
+Werner, M. (2021, 12 december). JavaScript Drag and Drop With Backend Interactivity. Medium. Geraadpleegd op 15 maart 2022, van https://javascript.plainenglish.io/javascript-drag-and-drop-with-backend-interactivity-90f5ed68e576
