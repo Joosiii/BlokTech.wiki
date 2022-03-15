@@ -7,3 +7,11 @@ Grannell, C., & Smith, J. L. (2021, 12 augustus). The best code editors in 2022:
 JavaScript - href vs onclick for callback function on Hyperlink. (2009, 1 juli). Stack Overflow. Geraadpleegd op 13 maart 2022, van https://stackoverflow.com/questions/1070760/javascript-href-vs-onclick-for-callback-function-on-hyperlink
 
 Werner, M. (2021, 12 december). JavaScript Drag and Drop With Backend Interactivity. Medium. Geraadpleegd op 15 maart 2022, van https://javascript.plainenglish.io/javascript-drag-and-drop-with-backend-interactivity-90f5ed68e576
+
+
+
+https://www.webtrickshome.com/forum/how-to-display-uploaded-image-in-html-using-javascript
+
+https://docs.mongodb.com/manual/reference/method/db.collection.replaceOne/
+
+https://www.mongodbtutorial.org/mongodb-crud/mongodb-updateone/
