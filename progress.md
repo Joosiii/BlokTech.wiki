@@ -33,6 +33,6 @@ Ik zal hieronder uitleggen wat ik elke week gedaan heb binnen het project.
 ### Week 5
 - Wiki 'af'maken en opmaken
 - Heroku werkend proberen te krijgen
-- Back-End afronden: finishing touches en foto's uploaden mogelijk maken
+- Back-End afronden: finishing touches en proberen foto's uploaden mogelijk maken
 - Front-End afronden: progressive enhancement afmaken en een web API toevoegen
 
