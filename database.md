@@ -60,3 +60,18 @@ db.collection('name').findOne({query});
 ```
 **Let op!** Aangezien het altijd even duurt tot een database geladen is, is het belangrijk dat je asynchrone functies gebruikt wanneer je hier iets mee doet. Zet dan ook `async` voor de arrowed function en `await` voor de regel waarin je de database aanroept.
 
+Verder ziet de structuur van een database entry er binnen mijn applicatie als volgt uit:
+```
+  {
+        "name": "",
+        "age": "",
+        "bio": "",
+        "interests": ["", ""],
+        "name_a": "",
+        "age_a": "",
+        "type_a": "",
+        "breed_a": "",
+        "bio_a": ""
+  }
+```
+
