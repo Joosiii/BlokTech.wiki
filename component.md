@@ -3,6 +3,32 @@ Met JavaScript is het mogelijk om een zogenaamde Progressive Enhancement toe te 
 
 ## Progressive Enhancements
 ### Shared Profile View
+Mijn applicatie werkt met een gedeeld profiel van de gebruiker en zijn of haar huisdier. Ik wilde graag deze twee profielen apart laten zien via een gescheiden interface. Ik heb er door middel van JavaScript voor gezorgd dat er twee icoontjes bovenaan het scherm te vinden zijn waar de gebruiker op kan klikken om te switchen van het gebruiker-profiel naar het huisdier-profiel.
+
+Zo ziet het eruit met JavaScript uitgeschakeld:\
+![image](https://user-images.githubusercontent.com/82580473/159189001-c7cc0e2c-abe3-449e-85d2-f572198801e9.png)
+
+Zo ziet de Progressive Enhancement eruit:\
 ![image](https://user-images.githubusercontent.com/82580473/159188987-5ad0b5d6-1137-4c9f-89db-7aa5cf209309.png)
 ![image](https://user-images.githubusercontent.com/82580473/159188992-ef80e86b-a079-42b5-9ab7-56d11c3e2bc3.png)
-![image](https://user-images.githubusercontent.com/82580473/159189001-c7cc0e2c-abe3-449e-85d2-f572198801e9.png)
+
+Dit geldt naast de maak-profiel-pagina natuurlijk ook voor de profiel-pagina zelf.
+
+Zo ziet het eruit met JavaScript uitgeschakeld:\
+![image](https://user-images.githubusercontent.com/82580473/159189496-d38dce45-462b-4074-b2d8-ae2a1f725f38.png)
+
+Zo ziet de Progressive Enhancement eruit:\
+![image](https://user-images.githubusercontent.com/82580473/159189470-a3e74170-662f-431a-a92a-a8c5832d9513.png)
+![image](https://user-images.githubusercontent.com/82580473/159189465-250b870b-e7eb-4ff0-a17c-a7e42c73a5f0.png)
+
+### Foto Upload Preview
+Mijn originele plan was om een Progressive Enhancement rondom geüploade foto's te maken. Helaas is het me niet gelukt om de back-end rondom foto's uploaden voor elkaar te krijgen, dus is de foto upload optie die nu in mijn applicatie zit een soort dummy-functie. Desalniettemin heb ik toch door middel van JavaScript een soort preview in mijn applicatie verwerkt, waarmee de gebruiker gelijk de foto kan zien die hij/zij zojuist heeft geüpload.
+
+Zo ziet het eruit met JavaScript uitgeschakeld:\
+![image](https://user-images.githubusercontent.com/82580473/159189542-af08ab96-059c-4f89-95a8-f66d4142eb66.png)
+
+Zo ziet de Progressive Enhancement eruit:\
+![image](https://user-images.githubusercontent.com/82580473/159189525-fc3d4391-3dcf-4196-b989-174e73efa5df.png)
+
+### Pre-Checked Checkboxes when editing##
+Tot slot wil ik de gebruiker
