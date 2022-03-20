@@ -3,7 +3,6 @@
 - [Job Stories](https://github.com/Joosiii/BlokTech/wiki/jobstories)
 - [Requirements](https://github.com/Joosiii/BlokTech/wiki/requirements)
 - [Interface](https://github.com/Joosiii/BlokTech/wiki/interface)
-- [Design & Styling](https://github.com/Joosiii/BlokTech/wiki/designstyling)
 
 ## Configuration
 - [Version Control](https://github.com/Joosiii/BlokTech/wiki/versioncontrol)
