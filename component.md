@@ -30,5 +30,11 @@ Zo ziet het eruit met JavaScript uitgeschakeld:\
 Zo ziet de Progressive Enhancement eruit:\
 ![image](https://user-images.githubusercontent.com/82580473/159189525-fc3d4391-3dcf-4196-b989-174e73efa5df.png)
 
-### Pre-Checked Checkboxes when editing##
-Tot slot wil ik de gebruiker
+### Pre-Checked Checkboxes when editing
+Tot slot wil ik de gebruiker een betere ervaring bieden bij het bewerken van het profiel. Wanneer het profiel voor het eerst wordt aangemaakt krijgt de gebruiker een aantal opties omtrent interesses door middel van checkboxes. Nu is het zonder JavaScript niet mogelijk om vervolgens dezelfde checkboxes weer in te schakelen bij het bewerkscherm van het profiel, maar ik heb met JavaScript code ervoor gezorgd dat dit nu wel het geval is.
+
+Zo ziet het eruit met JavaScript uitgeschakeld:\
+![image](https://user-images.githubusercontent.com/82580473/159189721-ce704c10-b138-4a7e-9f55-9736a1065122.png)
+
+Zo ziet de Progressive Enhancement eruit:\
+![image](https://user-images.githubusercontent.com/82580473/159189704-5c5f09b5-6b5c-4068-b65d-77a0b03523e1.png)
