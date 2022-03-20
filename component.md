@@ -40,3 +40,24 @@ Zo ziet het eruit met JavaScript uitgeschakeld:\
 
 Zo ziet de Progressive Enhancement eruit:\
 ![image](https://user-images.githubusercontent.com/82580473/159189704-5c5f09b5-6b5c-4068-b65d-77a0b03523e1.png)
+
+## API's
+Ook heb ik gebruik gemaakt van een API in mijn applicatie. Ik heb ervoor gekozen om een API in het profiel-maak-formulier te verwerken, namelijk de [REST Countries API](https://restcountries.com/). Deze API bevat een lijst van alle officiële landen wereldwijd, en ik gebruik deze om de gebruiker zijn/haar land van herkomst te laten kiezen uit een drop-down keuze element.\
+Deze ziet er als volgt uit:\
+![image](https://user-images.githubusercontent.com/82580473/159189906-87d03ce9-d836-4223-b297-0704f6b1d280.png)
+
+Door middel van de functie `fetch` kan de data uit deze API worden opgehaald en worden geplaatst als opties in het formulier, ik heb dit als volgt gedaan:
+```
+ fetch('https://restcountries.com/v2/all').then(res => {
+        return res.json();
+    }).then(countries => {
+        let output = "";
+        countries.forEach(country => {
+            output += `<option>${country.name}</option>`;
+        });
+        CountryDropdown.innerHTML = output;
+    }).catch(err => {
+        console.log(err);
+    });
+```
+Wanneer je deze functie vervolgens laat uitvoeren bij het document is de API geïmplementeerd in de applicatie!
