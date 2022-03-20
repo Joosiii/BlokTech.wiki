@@ -5,7 +5,7 @@
 - [Interface](https://github.com/Joosiii/BlokTech/wiki/interface)
 - [Design & Styling](https://github.com/Joosiii/BlokTech/wiki/designstyling)
 
-## Client-side
+## Configuration
 - [Version Control](https://github.com/Joosiii/BlokTech/wiki/versioncontrol)
 - [Text Editor](https://github.com/Joosiii/BlokTech/wiki/texteditor)
 - [Command Line](https://github.com/Joosiii/BlokTech/wiki/commandline)
