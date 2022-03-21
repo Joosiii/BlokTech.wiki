@@ -21,6 +21,5 @@
 - [Component](https://github.com/Joosiii/BlokTech/wiki/component)
 
 ## Meta
-- [Feedback](https://github.com/Joosiii/BlokTech/wiki/feedback)
 - [Progress](https://github.com/Joosiii/BlokTech/wiki/progress)
 - [Resources](https://github.com/Joosiii/BlokTech/wiki/resources)
