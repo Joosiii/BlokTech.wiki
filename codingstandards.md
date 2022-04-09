@@ -8,7 +8,7 @@ Ik heb mezelf dan ook een aantal standaarden opgelegd, om mijn code zo begrijpel
 Houdt het zo simpel mogelijk, schrijf geen overbodige of te lange code. Het is dan ook belangrijk om je document netjes te houden. Verwijder zo snel mogelijk code die niet meer nodig is en houdt je code semantisch op orde. Zo is je code een stuk overzichtelijker voor jezelf, wat natuurlijk efficiënter werken is, en is het begrijpelijker voor anderen die je code lezen.
 
 ### II. Logical Variables
-Het is belangrijk om je variabelen logische namen mee te geven, zodat je nooit hoeft te gaan puzzelen waar een variabele vandaan komt en wat deze eigenlijk doet. Het gebruik van bijvoorbeeld afkortingen is dan ook afgeraden, je kan beter volledig uitschrijven wat de variabele inhoudt. Hetzelfde geldt voor het benamen van id's of classes.
+Het is belangrijk om je variabelen logische namen mee te geven, zodat je nooit hoeft te gaan puzzelen waar een variabele vandaan komt en wat deze eigenlijk doet. Het gebruik van bijvoorbeeld afkortingen is dan ook afgeraden, je kan beter volledig uitschrijven wat de variabele inhoudt. Hetzelfde geldt voor het benamen van id's of classes. Gebruik dus niet: `const pg1 = 13` maar `const PriemGetal1 = 13`.
 
 ### III. Comment Code
 Om aan jezelf en aan anderen duidelijk te maken wat voor code je schrijft en wat de functie is van de code, is het belangrijk om comment codes toe te voegen binnen je code. Een voorbeeld van een stukje comment code:
