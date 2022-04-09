@@ -1,1 +1,2 @@
 # Deployment
+In de ontwikkelingsfase is het gemakkelijk om je applicatie te hosten via localhost, maar wanneer de app klaar is en zichtbaar moet worden voor een wat groter publiek dan alleen jezelf, moet deze gehost worden op een openbare server. Dit wordt ook wel 'deployment' genoemd.
