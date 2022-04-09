@@ -36,3 +36,8 @@ Ik zal hieronder uitleggen wat ik elke week gedaan heb binnen het project.
 - Back-End afronden: finishing touches en proberen foto's uploaden mogelijk maken
 - Front-End afronden: progressive enhancement afmaken en een web API toevoegen
 
+### Week 9 (Herkansing)
+- Wiki gereed maken voor Project Tech herkansing: Coding Standards, Linters en Deployment pagina's afmaken
+- Eigen app hosten op heroku ipv de team app die momenteel erop gehost wordt
+- Wat Front End aanpassingen doen: nettere code schrijven (onclicks eruit halen), active states toevoegen
+- Front End wiki pagina's gereed maken voor Front End herkansing: onderzoek toevoegen (alternatieven beschrijven en uitleggen waarom ik deze API heb gekozen)
