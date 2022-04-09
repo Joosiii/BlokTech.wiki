@@ -2,7 +2,7 @@
 In de ontwikkelingsfase is het gemakkelijk om je applicatie te hosten via localhost, maar wanneer de app klaar is en zichtbaar moet worden voor een wat groter publiek dan alleen jezelf, moet deze gehost worden op een openbare server. Dit wordt ook wel 'deployment' genoemd.
 
 ## Services
-Er zijn verschillende services die voor jou je app kunnen deployen, op basis van je map met bestanden wordt je applicatie gebouwd en opgeslagen en gehost op een server. Dit kan of een privé server zijn, of een regionale server in de buurt.
+Er zijn verschillende services die voor jou je app kunnen deployen, op basis van je map met bestanden wordt je applicatie gebouwd en opgeslagen en gehost op een server. Dit kan of een privé server zijn, of een regionale server in de buurt. Ik ben naar een aantal hosting services gaan kijken welke Node.js ondersteunen. Er zijn een aantal goede gratis services, maar uiteraard ook services met een 'montly subscription fee', die je in ruil hiervoor weer wat meer mogelijkheden aanbieden. Een goede betaalde service is [DigitalOcean](https://www.digitalocean.com/), welke de gebruiker een persoonlijke cloud infrastructuur aanbiedt. Het nadeel hieraan is dat het niet heel beginners-vriendelijk is, aangezien het best lastig is om zo'n infrastructuur op te zetten en te managen. Met services die een gratis plan aanbieden, als [Heroku](www.heroku.com) of [Google Cloud Services](https://cloud.google.com/) deploy je je applicatie op een cloud van de service zelf, welke werken via regionale servers. Ik zal voor dit project natuurlijk een gratis service uitkiezen.
 
 ## Heroku
 Ik heb besloten om mijn app te gaan hosten via [Heroku](www.heroku.com). Met deze 'cloud platform as a service' maak je ten eerste een account aan.
