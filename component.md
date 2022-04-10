@@ -33,13 +33,22 @@ Zo ziet de Progressive Enhancement eruit:\
 ![image](https://user-images.githubusercontent.com/82580473/159189525-fc3d4391-3dcf-4196-b989-174e73efa5df.png)
 
 ### Pre-Checked Checkboxes when editing
-Tot slot wil ik de gebruiker een betere ervaring bieden bij het bewerken van het profiel. Wanneer het profiel voor het eerst wordt aangemaakt krijgt de gebruiker een aantal opties omtrent interesses door middel van checkboxes. Nu is het zonder JavaScript niet mogelijk om vervolgens dezelfde checkboxes weer in te schakelen bij het bewerkscherm van het profiel, maar ik heb met JavaScript code ervoor gezorgd dat dit nu wel het geval is.
+Ook wil ik de gebruiker een betere ervaring bieden bij het bewerken van het profiel. Wanneer het profiel voor het eerst wordt aangemaakt krijgt de gebruiker een aantal opties omtrent interesses door middel van checkboxes. Nu is het zonder JavaScript niet mogelijk om vervolgens dezelfde checkboxes weer in te schakelen bij het bewerkscherm van het profiel, maar ik heb met JavaScript code ervoor gezorgd dat dit nu wel het geval is.
 
 Zo ziet het eruit met JavaScript uitgeschakeld:\
 ![image](https://user-images.githubusercontent.com/82580473/159189721-ce704c10-b138-4a7e-9f55-9736a1065122.png)
 
 Zo ziet de Progressive Enhancement eruit:\
 ![image](https://user-images.githubusercontent.com/82580473/159189704-5c5f09b5-6b5c-4068-b65d-77a0b03523e1.png)
+
+### Active States
+Tot slot heb ik via JavaScript door middel van `addclasslist` active states toegevoegd aan mijn navbar en aan de profile-switchers. Standaard is de opacity maar 0.5, maar wanneer de class active wordt toegevoegd aan een icoontje wanneer je op de hieraan gekoppelde pagina bent verandert de opacity naar 1.
+
+Zo ziet het eruit met JavaScript uitgeschakeld:\
+![image](https://user-images.githubusercontent.com/82580473/162624898-f7f2f8b6-ae45-4d5e-a04e-f9379f36620d.png)
+
+Zo ziet de Progressive Enhancement eruit:\
+![image](https://user-images.githubusercontent.com/82580473/162624825-3b31a9c8-99c3-49c2-8431-e39589140e08.png)
 
 ## API's
 Om te beginnen ben ik wat onderzoek gaan doen naar verschillende API's die ik eventueel zou kunnen gebruiken. Je hebt twee verschillende soorten API's, Web API's en Third Party API's. Het verschil tussen deze twee is dat je via Web API's vooral ruwe data ophaalt, welke dan in een grote online lijst staat genoteerd. Bij gebruik van Third Party API's heb je ook de mogelijkheid om functionaliteiten van dus 'derde partijen' op te halen en te implementeren in je applicatie. Zo werken deze als een soort extensies voor JavaScript, aangezien je hiermee functies erbij kan halen die niet origineel kan gebruiken. 
