@@ -23,3 +23,16 @@ https://attacomsian.com/blog/javascript-dom-get-all-child-nodes-of-an-element#:~
 
 https://www.w3schools.com/jsref/jsref_includes_array.asp
 
+https://en.wikipedia.org/wiki/Heroku
+
+https://geshan.com.np/blog/2021/01/free-nodejs-hosting/#quick-comparison-of-free-node.js-hosting-services
+
+https://www.codeinwp.com/blog/best-nodejs-hosting/
+
+https://www.oreilly.com/library/view/clean-code-a/9780136083238/
+
+https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
+
+https://github.com/sds/scss-lint
+
+https://betterprogramming.pub/comparing-the-top-three-style-guides-and-setting-them-up-with-eslint-98ea0d2fc5b7
