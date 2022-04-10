@@ -11,28 +11,28 @@ Werner, M. (2021, 12 december). JavaScript Drag and Drop With Backend Interactiv
 
 
 
-https://www.webtrickshome.com/forum/how-to-display-uploaded-image-in-html-using-javascript
+db.collection.replaceOne() — MongoDB Manual. (2020). MongoDB. https://www.mongodb.com/docs/manual/reference/method/db.collection.replaceOne/
 
-https://docs.mongodb.com/manual/reference/method/db.collection.replaceOne/
+Guimarães, G. (2021, 23 september). What is a linter and why your team should use it? SourceLevel. https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-itHow To Display Uploaded Image In Html Using Javascript ? 
 
-https://www.mongodbtutorial.org/mongodb-crud/mongodb-updateone/
+Tweet. (2021). WebTricksHome. https://www.webtrickshome.com/forum/how-to-display-uploaded-image-in-html-using-javascriptHow to store an array in localstorage js. 
 
-https://gist.github.com/nrojas13/68b79e21d0c81aa22ad762c9a4db38d0
+(2022). Gist. https://gist.github.com/nrojas13/68b79e21d0c81aa22ad762c9a4db38d0JavaScript Array includes() Method. 
 
-https://attacomsian.com/blog/javascript-dom-get-all-child-nodes-of-an-element#:~:text=To%20get%20all%20child%20nodes,0)%20to%20access%20individual%20nodes.
+(2020). W3schools. https://www.w3schools.com/jsref/jsref_includes_array.asp
 
-https://www.w3schools.com/jsref/jsref_includes_array.asp
+Manandhar, G. (2021, 14 januari). Geshan's Blog. Geshan’s Blog. https://geshan.com.np/blog/2021/01/free-nodejs-hosting/#quick-comparison-of-free-node.js-hosting-services
 
-https://en.wikipedia.org/wiki/Heroku
+Martin, R. C. (2019). Clean Code: A Handbook of Agile Software Craftsmanship. O’Reilly Online Learning. https://www.oreilly.com/library/view/clean-code-a/9780136083238/
 
-https://geshan.com.np/blog/2021/01/free-nodejs-hosting/#quick-comparison-of-free-node.js-hosting-services
+MongoDB Tutorial. (2022, 22 februari). MongoDB updateOne(): Updating a Single Document. https://www.mongodbtutorial.org/mongodb-crud/mongodb-updateone/
 
-https://www.codeinwp.com/blog/best-nodejs-hosting/
+Newcomer, C. (2022, 22 maart). 9 of the Best Node.js Hosting Platforms for 2022 (Free and Paid). CodeinWP. https://www.codeinwp.com/blog/best-nodejs-hosting/
 
-https://www.oreilly.com/library/view/clean-code-a/9780136083238/
+Orona-Calvert, Z. (2022, 30 maart). Compare the Top 3 Style Guides and Set Them Up With ESLint. Medium. https://betterprogramming.pub/comparing-the-top-three-style-guides-and-setting-them-up-with-eslint-98ea0d2fc5b7S. 
 
-https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
+(2022). GitHub - sds/scss-lint: Configurable tool for writing clean, consistent SCSS. GitHub. https://github.com/sds/scss-lintShah, A. (2021, 23 september). 
 
-https://github.com/sds/scss-lint
+How to get the children of an element using JavaScript. Atta-Ur-Rehman Shah. https://attacomsian.com/blog/javascript-dom-get-all-child-nodes-of-an-element#:%7E:text=To%20get%20all%20child%20nodes,0)%20to%20access%20individual%20nodes.
 
-https://betterprogramming.pub/comparing-the-top-three-style-guides-and-setting-them-up-with-eslint-98ea0d2fc5b7
+Wikipedia contributors. (2022, 28 februari). Heroku. Wikipedia. https://en.wikipedia.org/wiki/Heroku
